@@ -14,13 +14,13 @@ jobs:
           key: ${{ runner.os }}-pip
       - uses: actions/setup-python@v4
         with:
-          python-version: '3.11'
+          python-version: '3.13'
       - run: pip install "django>=5"
       - run: python3 manage.py migrate
       - uses: actions/checkout@v3
         name: "Download grader scripts"
         with:
-          repository: utah-cs3550-fa24/autotester
+          repository: utah-cs3550-fa25/autotester
           path: autotester
           ref: main
       - name: Load homework info

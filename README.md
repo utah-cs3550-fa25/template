@@ -1,11 +1,11 @@
 Your assignment repository
 ==========================
 
-Please use this repository to hold all of your work for CS 4470
-compilers. You will submit your assigments, and they will be graded,
-using the contents of this repository only, at the commit
-corresponding to the latest possible submission time (including
-all granted extensions).
+Please use this repository to hold all of your work for CS 3550 Web
+Development I. You will submit your assigments, and they will be
+graded, using the contents of this repository only, at the commit
+corresponding to the latest possible submission time (including all
+granted extensions).
 
 This repository is private. You should not be able to view another
 student's repository and they should not be able to view yours.
@@ -22,7 +22,8 @@ some Python defaults but you can edit it if you notice junk files
 being committed to your repository.
 
 Do not, under any circumstances, create a folder called `autotester`
-in the root of this repository. If you do, the autotester will break.
+in the root of this repository. If you do, the autotester will break
+and you won't pass any future assignments.
 
 Github Actions
 --------------
@@ -30,9 +31,8 @@ Github Actions
 Every time you push to this repository, it will auto-test the current
 homework assignment. The auto-test will roll over to the next week's
 assignment on the Monday after the previous assignment is due. The
-auto-tester only tests the "presubmission" component of the homework
-assignment. Passing the auto-tester doesn't mean you get full points
-on the homework!
+auto-tester only tests "Phase I" of each homework assignment. Passing
+the auto-tester doesn't mean you get full points on the homework!
 
 Github actions will email you every time you push, if you fail a test.
 This will be pretty often while you're working on the presubmission.
